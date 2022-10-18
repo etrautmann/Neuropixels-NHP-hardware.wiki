@@ -1,7 +1,9 @@
 Welcome to the Neuropixels-NHP-hardware wiki!
 
-Insertion approaches
+# Insertion approaches
 
-1) 
+## Single probe, depth 0-20 mm from dura surface
 
-2) 
+## Single probe, depth > 20 mm
+
+## Multiple probes, any depth
