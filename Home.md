@@ -14,6 +14,16 @@ These considerations are not unique to the Neuropixels-NHP probe of course, but 
 
 ## 1) Single probe, depth 0-20 mm from dura surface
 
+### Using non-penetrating (blunt) guide tube
+
+If recording superficially, it may be preferable to record using a non-penetrating or blunt guide tube to prevent any damage to superficial layers of cortex. This is a tradeoff between the desire to prevent superficial tissue damage, and the challenge of penetrating the dura with the probe. In this case, it is typically helpful to place a blunt guide tube over the targeted region, either in a guide grid or using a mechanical fixture independent of the probe drive, then pre-penetrating the dura using a sharp tungsten single electrode (e.g.: FHC electrode **insert link**) through the guide tube. This creates a micro-perforation in the dura, allowing the silicon electrode to pass through. 
+
+
+Note: We typically use 22-gauge stainless steel guide tubes, which provides a bit of tolerance between the size of the probe (125 um) and the guide tube ID (500 um). While this may seem like excessive additional tolerance, in practice this is useful for aligning and inserting the probe. 
+
+### Using penetrating (sharp) guide tube
+
+
 ## 2) Single probe, depth greater than 20 mm
 
 The primary additional consideration when recording from a deeper target is the additional importance of point #4 above: Maintaining precise alignment of the drive axis with the penetration hole. The Neuropixels-NHP probe's shank is comprised of silicon (glass), with mechanical properties roughly similar to an optical fiber. If there is misalignment between the electrode drive insertion axis, inserting the probe very deep will create lateral forces on the shank of the probe, since the probe will be constrained to stay within the insertion location in the dura. These lateral forces are generally small and not a problem for shallow insertions, but become increasingly important to minimize for deeper targets. Any misalignment between the probe axis and the guide tube or insertion hole can cause the probe shank to break if inserted beyond a certain point. The safest deep insertion point primarily depends on the degree of mechanical misalignment, which may be difficult to measure. While this may seem to be an obvious and straightforward point, commercially available electrode drives are not built with this set of constraints in mind, and few systems are optimized for alignment precision of ~100um between the guide tube and probe. 
