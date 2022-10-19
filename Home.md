@@ -14,6 +14,15 @@ These considerations are not unique to the Neuropixels-NHP probe of course, but 
 
 ## 1) Single probe, depth 0-20 mm from dura surface
 
-## Single probe, depth > 20 mm
+## 2) Single probe, depth greater than 20 mm
 
-## Multiple probes, any depth
+The primary additional consideration when recording from a deeper target is the additional importance of point #4 above: Maintaining precise alignment of the drive axis with the penetration hole. The Neuropixels-NHP probe's shank is comprised of silicon (glass), with mechanical properties roughly similar to an optical fiber. If there is misalignment between the electrode drive insertion axis, inserting the probe very deep will create lateral forces on the shank of the probe, since the probe will be constrained to stay within the insertion location in the dura. These lateral forces are generally small and not a problem for shallow insertions, but become increasingly important to minimize for deeper targets. Any misalignment between the probe axis and the guide tube or insertion hole can cause the probe shank to break if inserted beyond a certain point. The safest deep insertion point primarily depends on the degree of mechanical misalignment, which may be difficult to measure. While this may seem to be an obvious and straightforward point, commercially available electrode drives are not built with this set of constraints in mind, and few systems are optimized for alignment precision of ~100um between the guide tube and probe. 
+
+
+and the probe's axis, the probe tip will penetrate the dura at a specific point, but the probe shank will be constrained to 
+
+## 3) Multiple probes
+
+In addition to the considerations required for inserting a single probe, the primary additional consideration for inserting multiple probes is the potential for mechanical interference between the probes, insertion hardware, and any guide tubes or grids. In particular, it may be necessary to insert the probes off-axis with respect to the recording chamber and each other in order to prevent mechanical interference between the mounting hardware for multiple probes. 
+
+
