@@ -1,6 +1,6 @@
 Welcome to the Neuropixels-NHP-hardware wiki. This is a collection of engineering approaches for 
 
-# Example Case studies
+# Implementation examples
 
 * [Example 1 - Motor cortex ](https://github.com/etrautmann/Neuropixels-NHP-hardware/wiki/Example-1---Motor-cortex)
 
