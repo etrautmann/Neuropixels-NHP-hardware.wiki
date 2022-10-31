@@ -1,5 +1,16 @@
 Welcome to the Neuropixels-NHP-hardware wiki. This is a collection of engineering approaches for 
 
+# Example Case studies
+
+* [Example 1 - Motor cortex ](https://github.com/etrautmann/Neuropixels-NHP-hardware/wiki/Example-1---Motor-cortex)
+
+* [Example 2 - Visual cortex](https://github.com/etrautmann/Neuropixels-NHP-hardware/wiki/Example-2---Visual-cortex)
+
+* [Example 3 - Multiple probes in IT cortex](https://github.com/etrautmann/Neuropixels-NHP-hardware/wiki/%23-Example-3---Multiple-probes-in-IT-cortex-(deep-insertion))
+
+* [Example 4 - LIP](https://github.com/etrautmann/Neuropixels-NHP-hardware/wiki/Example-4---LIP)
+
+
 # Use cases
 
 In general, few modifications are required to use Neuropixels NHP probes for a standard experimental workflow. The most common scenario - recording with a single probe with insertion depth between 0 to roughly 20mm from the surface of the dura, is straightforward. This type of recording, primarily requires an appropriate mechanical adapter to mount the Neuropixels-NHP probe to an electrode drive for insertion, and the remaining considerations should be familiar to experimentalists with experience with other acute recording technologies.  
@@ -36,15 +47,6 @@ and the probe's axis, the probe tip will penetrate the dura at a specific point,
 In addition to the considerations required for inserting a single probe, the primary additional consideration for inserting multiple probes is the potential for mechanical interference between the probes, insertion hardware, and any guide tubes or grids. In particular, it may be necessary to insert the probes off-axis with respect to the recording chamber and each other in order to prevent mechanical interference between the mounting hardware for multiple probes. 
 
 
-# Example Case studies
-
-* [Example 1 - Motor cortex ](https://github.com/etrautmann/Neuropixels-NHP-hardware/wiki/Example-1---Motor-cortex)
-
-* [Example 2 - Visual cortex](https://github.com/etrautmann/Neuropixels-NHP-hardware/wiki/Example-2---Visual-cortex)
-
-* [Example 3 - Multiple probes in IT cortex](https://github.com/etrautmann/Neuropixels-NHP-hardware/wiki/%23-Example-3---Multiple-probes-in-IT-cortex-(deep-insertion))
-
-* [Example 4 - LIP](https://github.com/etrautmann/Neuropixels-NHP-hardware/wiki/Example-4---LIP)
 
 
 # Hardware Links
