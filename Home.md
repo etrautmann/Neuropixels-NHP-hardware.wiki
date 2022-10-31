@@ -47,4 +47,8 @@ In addition to the considerations required for inserting a single probe, the pri
 . [Example 4 - LIP](https://github.com/etrautmann/Neuropixels-NHP-hardware/wiki/Example-4---LIP)
 
 
+# Hardware Links
+
+. rail guide: [2mm linear rail bearing](https://www.mcmaster.com/8381K2/)
+
 
