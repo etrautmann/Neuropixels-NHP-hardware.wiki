@@ -39,6 +39,9 @@ In addition to the considerations required for inserting a single probe, the pri
 # Example Case studies
 
 [Example 1 - Motor cortex ](https://github.com/etrautmann/Neuropixels-NHP-hardware/wiki/Example-1---Motor-cortex)
+[Example 2 - Visual cortex](https://github.com/etrautmann/Neuropixels-NHP-hardware/wiki/Example-2---Visual-cortex)
 [Example 3 - Multiple probes in IT cortex](https://github.com/etrautmann/Neuropixels-NHP-hardware/wiki/%23-Example-3---Multiple-probes-in-IT-cortex-(deep-insertion))
+
+
 
 
