@@ -51,11 +51,25 @@ In addition to the considerations required for inserting a single probe, the pri
 
 Adapters have been designed, fabricated, and tested for several drive manufacturers. Please submit a pull request if you have designed adapters or ancillary hardware that may be useful for others. 
 
-## Narishige
+## Narishige drive adapter
 
-Narishige drives work well for use cases involving 1 or possibly two probes, where each probe is aligned with the primary axis of a recording chamber. Off axis insertions require additional custom adapters to achieve the desired insertion angle. For on-axis insertions, a simple adapter can be used to mount the 1/4" neuropixels dovetail rod on the Narishige drive
+Narishige drives work well for use cases involving 1 or possibly two probes, where each probe is aligned with the primary axis of a recording chamber. Off axis insertions require additional custom adapters to achieve the desired insertion angle. For on-axis insertions, a simple adapter can be used to mount the 1/4" neuropixels dovetail rod on the Narishige drive. This adapter is intended to be machined from aluminum, which can be done easily using services such as Protolabs or [Xometry](https://www.xometry.com/). 
 
 [Narishige Drive Adapter](https://github.com/etrautmann/Neuropixels-NHP-hardware/tree/main/Narishige%20drive%20adapter)
+
+## NAN drive adapter
+
+NAN drives are relatively low profile and have a long drive range (80 mm), which may have advantages for certain workflows. The NAN drives can be ordered with adapters that allow for off-axis insertion and 6 degree-of-freedom positioning, via the [NAN 6-DOF system](https://www.naninstruments.com/6d-6ch). This system makes it possible to position multiple probes off axis. In practice, there are several challenges we have experienced working with this system: 
+
+1. Achieving sub one-degree angular precision on the NAN 6-DOF is challenging due to the small angle markings and limits of visual acuity and precision. This is primarily important if attempting to hit small and deep targets that require targeting precision. 
+2. It is challenging to adjust some degrees of freedom without moving along others as well. In particular, adjusting the horizontal screws to move the drive towards or away from the chamber will change the drive angle as well, due to mechanical hysteresis. 
+
+## Other manufacturers
+
+We have not (yet) developed or tested drive adapters for Thomas, FHC, Alpha Omega, but are happy to include additional resources here if designs become available. 
+
+
+ 
 
 # Hardware Links
 
