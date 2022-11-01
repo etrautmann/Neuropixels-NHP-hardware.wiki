@@ -47,7 +47,15 @@ and the probe's axis, the probe tip will penetrate the dura at a specific point,
 In addition to the considerations required for inserting a single probe, the primary additional consideration for inserting multiple probes is the potential for mechanical interference between the probes, insertion hardware, and any guide tubes or grids. In particular, it may be necessary to insert the probes off-axis with respect to the recording chamber and each other in order to prevent mechanical interference between the mounting hardware for multiple probes. 
 
 
+# Drive adapters
 
+Adapters have been designed, fabricated, and tested for several drive manufacturers. Please submit a pull request if you have designed adapters or ancillary hardware that may be useful for others. 
+
+## Narishige
+
+Narishige drives work well for use cases involving 1 or possibly two probes, where each probe is aligned with the primary axis of a recording chamber. Off axis insertions require additional custom adapters to achieve the desired insertion angle. For on-axis insertions, a simple adapter can be used to mount the 1/4" neuropixels dovetail rod on the Narishige drive
+
+[Narishige Drive Adapter](https://github.com/etrautmann/Neuropixels-NHP-hardware/tree/main/Narishige%20drive%20adapter)
 
 # Hardware Links
 
