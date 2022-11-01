@@ -53,7 +53,7 @@ Adapters have been designed, fabricated, and tested for several drive manufactur
 
 ## Narishige drive adapter
 
-Narishige drives work well for use cases involving 1 or possibly two probes, where each probe is aligned with the primary axis of a recording chamber. Off axis insertions require additional custom adapters to achieve the desired insertion angle. For on-axis insertions, a simple adapter can be used to mount the 1/4" neuropixels dovetail rod on the Narishige drive. This adapter is intended to be machined from aluminum, which can be done easily using services such as Protolabs or [Xometry](https://www.xometry.com/). 
+Narishige drives work well for use cases involving 1 or possibly two probes, where each probe is aligned with the primary axis of a recording chamber. Off axis insertions require additional custom adapters to achieve the desired insertion angle. For on-axis insertions, a simple adapter can be used to mount the 1/4" neuropixels dovetail rod on the Narishige drive. This adapter is intended to be machined from aluminum, which can be done easily using services such as [Protolabs](https://www.protolabs.com/) or [Xometry](https://www.xometry.com/). 
 
 [Narishige Drive Adapter](https://github.com/etrautmann/Neuropixels-NHP-hardware/tree/main/Narishige%20drive%20adapter)
 
