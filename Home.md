@@ -61,14 +61,16 @@ Narishige drives work well for use cases involving 1 or possibly two probes, whe
 
 NAN drives are relatively low profile and have a long drive range (80 mm), which may have advantages for certain workflows. The NAN drives can be ordered with adapters that allow for off-axis insertion and 6 degree-of-freedom positioning, via the [NAN 6-DOF system](https://www.naninstruments.com/6d-6ch). This system makes it possible to position multiple probes off axis. In practice, there are several challenges we have experienced working with this system. This adapter is intended to be 3D printed using a resin printer (e.g.: Formlabs 3B, material: Tough 2000 or others)
 
-
-
 1. Achieving sub one-degree angular precision on the NAN 6-DOF is challenging due to the small angle markings and limits of visual acuity and precision. This is primarily important if attempting to hit small and deep targets that require targeting precision. 
 2. It is challenging to adjust some degrees of freedom without moving along others as well. In particular, adjusting the horizontal screws to move the drive towards or away from the chamber will change the drive angle as well, due to mechanical hysteresis. 
 
+## Thomas 
+
+Several adapter designs have been developed for Thomas MEM drives. This wiki includes one approach for adapting the IMEC 1/4" dovetail rod to the MEM drive. 
+
 ## Other manufacturers
 
-We have not (yet) developed or tested drive adapters for Thomas, FHC, Alpha Omega, but are happy to include additional resources here if designs become available. 
+We have not (yet) developed or tested drive adapters for FHC, Alpha Omega, but are happy to include additional resources here if designs become available. 
 
 
  
