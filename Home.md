@@ -78,5 +78,6 @@ We have not (yet) developed or tested drive adapters for FHC, Alpha Omega, but a
 # Hardware Links
 
 * rail guide: [2mm linear rail bearing](https://www.mcmaster.com/8381K2/)
-
+* [stainless steel wire](https://www.mcmaster.com/8908K21)
+* [M2 set screws](https://www.mcmaster.com/92605A043)
 
