@@ -18,7 +18,7 @@ There are four primary considerations:
 
 These considerations are not unique to the Neuropixels-NHP probe of course, but the mechanical form factor of the probe drives a different set of constraints for solving these challenges than with a single electrode or metal-sheathed probe (e.g.: plexon V or S-probe). 
 
-## 1) Single probe, depth 0-20 mm from dura surface
+## 1) Single probe, depth ~0-20 mm from dura surface
 
 ### Using non-penetrating (blunt) guide tube
 
