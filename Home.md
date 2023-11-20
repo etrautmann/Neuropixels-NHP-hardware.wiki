@@ -61,6 +61,8 @@ NAN drives are relatively low profile and have a long drive range (80 mm), which
 
 ## Thomas 
 
+[MEM drive adapter](https://github.com/etrautmann/Neuropixels-NHP-hardware/tree/d8439b0cd6de650ed32893431e10a3ff5add2666/example%20insertion%20systems/adapters%20for%20commercial%20drives/MEM%20drive%20adapter)
+
 Several adapter designs have been developed for Thomas MEM drives. This wiki includes one approach for adapting the IMEC 1/4" dovetail rod to the MEM drive. 
 
 ## Other manufacturers
