@@ -1,4 +1,4 @@
-Welcome to the Neuropixels-NHP-hardware wiki. This is a collection of engineering approaches for 
+Welcome to the Neuropixels-NHP-hardware wiki. This is an in-development collection of different approaches for mounting and inserting Neuropixels probes using different drive hardware. 
 
 # Commercial drive adapters
 
