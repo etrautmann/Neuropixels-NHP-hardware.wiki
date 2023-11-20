@@ -2,7 +2,9 @@ Welcome to the Neuropixels-NHP-hardware wiki. This is a collection of engineerin
 
 # Commercial drive adapters
 
-[Adapters for commercially available drives](https://github.com/etrautmann/Neuropixels-NHP-hardware/tree/d8439b0cd6de650ed32893431e10a3ff5add2666/example%20insertion%20systems/adapters%20for%20commercial%20drives)
+[Adapters for some commercially available drives](https://github.com/etrautmann/Neuropixels-NHP-hardware/tree/d8439b0cd6de650ed32893431e10a3ff5add2666/example%20insertion%20systems/adapters%20for%20commercial%20drives)
+
+Please submit a pull request with additional designs for adapters. 
 
 # Use cases
 
